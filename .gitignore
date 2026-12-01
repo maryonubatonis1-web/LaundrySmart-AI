@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.venv/
+.pytest_cache/
+*.pdf
+data/*.lock
+data/.*.tmp
