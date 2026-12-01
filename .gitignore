@@ -1,11 +1,32 @@
 __pycache__/
 *.py[cod]
+
+# Environment dan kredensial
 .env
 .env.*
 !.env.example
 .streamlit/secrets.toml
+
+# Virtual environment
 .venv/
+venv/
+
+# Cache dan hasil pengujian
 .pytest_cache/
-*.pdf
+.coverage
+htmlcov/
+
+# Data pelanggan dan transaksi pribadi
+data/pelanggan.json
+data/transaksi.json
 data/*.lock
 data/.*.tmp
+
+# File hasil ekspor
+*.pdf
+
+# Pengaturan editor lokal
+.vscode/
+
+# Dependencies
+node_modules/
