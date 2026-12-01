@@ -1,0 +1,95 @@
+:root {
+  --app-bg: #f5f6f8;
+  --card-bg: #ffffff;
+  --primary: #2563eb;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --border: #e5e7eb;
+}
+
+html, body, [class*="css"] {
+  font-family: Arial, Inter, sans-serif !important;
+  color: var(--text-primary);
+}
+
+[data-testid="stAppViewContainer"] {
+  background: var(--app-bg);
+}
+
+[data-testid="stMainBlockContainer"] {
+  max-width: 1280px;
+  padding: 1.5rem 2rem 3rem !important;
+}
+
+[data-testid="stSidebar"] {
+  background: #ffffff;
+  border-right: 1px solid var(--border);
+}
+
+.sidebar-brand {
+  padding: 0.35rem 0 0.8rem;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+  padding: 0.5rem 0.6rem;
+  border-radius: 0.4rem;
+}
+
+[data-testid="stSidebar"] [aria-checked="true"] p {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+[data-testid="stMetric"] {
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.55rem;
+  background: var(--card-bg);
+}
+
+[data-testid="stMetricLabel"] {
+  color: var(--text-secondary);
+}
+
+[data-testid="stForm"] {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.55rem;
+  background: var(--card-bg);
+}
+
+.stButton > button {
+  min-height: 2.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  background: #ffffff;
+  color: var(--text-primary);
+}
+
+.stButton > button[kind="primary"] {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #ffffff;
+}
+
+[data-testid="stDataFrame"] {
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+#MainMenu,
+[data-testid="stDeployButton"],
+footer {
+  visibility: hidden;
+}
+
+@media (max-width: 768px) {
+  [data-testid="stMainBlockContainer"] {
+    padding: 1rem 0.75rem 2rem !important;
+  }
+}
